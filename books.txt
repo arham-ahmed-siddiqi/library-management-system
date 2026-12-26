@@ -1,0 +1,2 @@
+B001, Introduction to Programming, Computer Science
+B002, Database Management Systems, Information Technology
