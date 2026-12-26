@@ -1,0 +1,4 @@
+Library Member Contact Information
+
+Each library member record may include a phone number
+to help the library contact its members when required.
